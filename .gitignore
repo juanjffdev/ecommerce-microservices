@@ -8,6 +8,8 @@ AGENTS.md
 .idea
 
 #Private Requirements
+docs
 mvp1.md
 order_service.md
 Decision.md
+casos-de-uso-order-service.md

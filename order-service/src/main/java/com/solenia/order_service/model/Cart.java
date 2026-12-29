@@ -4,20 +4,19 @@ import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-
 public class Cart {
 
-    private int id;
+    private Long cartId;
 
-    private int userId;
-
-    private OrderStatus status;
+    private Long userId;
 
     private LocalDateTime createdAt;
 }

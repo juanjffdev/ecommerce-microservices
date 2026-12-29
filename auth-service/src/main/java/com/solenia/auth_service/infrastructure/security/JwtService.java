@@ -33,6 +33,7 @@ public class JwtService {
         Instant now = Instant.now();
         String token = Jwts.builder()
                 .subject(String.valueOf(user.getId()))
+                .claim("name", user.getName())
                 .claim("email",user.getEmail())
                 .claim("role",user.getRole())
                 .issuedAt(Date.from(now))
@@ -55,6 +56,7 @@ public class JwtService {
         String subjetc = claims.getSubject();
         String email = claims.get("email", String.class);
         String role = claims.get("role",String.class);
+        String name = claims.get("name", String.class);
 
         if (Id <= 0
                 || subjetc.isEmpty()

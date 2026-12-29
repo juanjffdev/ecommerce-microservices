@@ -1,9 +1,7 @@
 package com.solenia.order_service.model;
 
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+import lombok.*;
+
 import java.math.BigDecimal;
 
 
@@ -13,13 +11,15 @@ import java.math.BigDecimal;
 @Builder
 public class CartItem {
 
-    private int id;
+    private Long id;
 
-    private int productId;
+    private Long cartId;
+
+    private Long productId;
 
     private String productName;
 
-    private BigDecimal unit_price;
+    private BigDecimal unitPrice;
 
-    private int quantity;
+    private Integer quantity;
 }
