@@ -1,0 +1,18 @@
+# [Número]. [Título corto de la decisión]
+
+* **Fecha:** YYYY-MM-DD
+* **Estado:** Propuesta | Aceptada | Reemplazada por [ADR-XXXX]
+
+## Contexto
+¿Cuál es el problema o necesidad técnica? ¿Qué restricciones existen (tiempo, rendimiento, equipo, arquitectura)? Describe los hechos sin juzgar aún.
+
+## Opciones consideradas
+* **Opción A:** Breve descripción (pros y contras).
+* **Opción B:** Breve descripción (pros y contras).
+
+## Decisión
+Elegimos **[Opción X]** porque [razón principal que resuelve el contexto].
+
+## Consecuencias
+* **Positivas:** Qué ganamos con esta elección.
+* **Negativas / Riesgos:** Qué deuda técnica asumimos, qué se vuelve más difícil o qué debemos vigilar.
